@@ -4,16 +4,49 @@ html, body {
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #ddd;
+    font-family: 'Nunito', sans-serif;
+    background-image: url("imagebg.jpg");
     line-height: 1.65;
     padding-bottom: 100px;
+    color: #333;
 }
 
 .container-satu {
     width: 800px;
     margin: 50px auto;
-    background-color: #fff;
+    background-color: #F8BBD0;
     padding: 20px;
     box-sizing: border-box;
+    display: flex;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
+
+.sidebar-satu {
+    width: 20%;
+    padding: 10px;
+    order: 1;
+    background-color: #DCE8D6;
+    font-family: 'Caveat', cursive;
+    border-radius: 15px;
+}
+
+.kolom-utama {
+    width: 60%;
+    padding: 10px;
+    order: 2;
+    font-family: 'Nunito', sans-serif;
+    border-radius: 15px;
+    text-align: justify;
+}
+
+.sidebar-dua {
+    width: 20%;
+    padding: 10px;
+    order: 3;
+    font-family: 'Caveat', cursive;
+    background-color: #DCE8D6;
+    border-radius: 15px;
+}
+
+
